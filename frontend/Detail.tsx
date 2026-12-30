@@ -1,5 +1,5 @@
 ﻿import { useState } from "react";
-import { Download, ScanText, ShieldCheck } from "lucide-react";
+import { Download } from "lucide-react";
 import type { Flow } from "./types";
 export function Badge({ text }: { text: string }) {
   return <span className={"badge " + text}>● {text.replaceAll("_", " ")}</span>;
@@ -100,7 +100,7 @@ export function Detail({
         <section>
           <div className="row spread">
             <h2>
-              <ScanText /> ReviewLens AI
+              <img src="/reviewlens.svg" width="24" height="24" alt="" /> ReviewLens AI
             </h2>
             <Badge text={a.overall_sentiment} />
           </div>
@@ -153,7 +153,7 @@ export function Detail({
         <section>
           <div className="row spread">
             <h2>
-              <ShieldCheck /> ReplyGuard AI
+              <img src="/replyguard.svg" width="24" height="24" alt="" /> ReplyGuard AI
             </h2>
             <Badge text={y.approval_status} />
           </div>

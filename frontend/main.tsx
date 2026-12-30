@@ -1,7 +1,6 @@
 ﻿import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
-  Layers,
   LayoutDashboard,
   ClipboardCheck,
   Activity,
@@ -171,7 +170,7 @@ function App() {
   return (
     <main className="login panel">
       <h1>
-        <Layers /> ReputeAI
+        <img src="/reputeai.svg" width="36" height="36" alt="" /> ReputeAI
       </h1>
       <p>Sign in to your reputation workspace.</p>
       <form
@@ -232,7 +231,7 @@ function Shell({ user }: { user: Session }) {
       </a>
       <aside>
         <h1>
-          <Layers /> ReputeAI
+          <img src="/reputeai.svg" width="36" height="36" alt="" /> ReputeAI
         </h1>
         <nav>
           {tabs.map((t, i) => {
@@ -253,7 +252,7 @@ function Shell({ user }: { user: Session }) {
           <b>Agent availability</b>
           {["ReviewLens", "ReplyGuard"].map((n) => (
             <div key={n}>
-              {n} <Badge text={services[n.toUpperCase()] ?? "Checking"} />
+              <span style={{display:"inline-flex",alignItems:"center",gap:6}}><img src={n === "ReplyGuard" ? "/replyguard.svg" : "/reviewlens.svg"} width="20" height="20" alt="" />{n}</span> <Badge text={services[n.toUpperCase()] ?? "Checking"} />
             </div>
           ))}
         </footer>
